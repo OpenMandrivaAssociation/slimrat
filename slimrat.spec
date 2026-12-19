@@ -3,7 +3,7 @@
 Summary:	Utility for downloading files from Rapidshare, Depositfiles etc
 Name:		slimrat
 Version:	1.1
-Release:	0.%{beta}.1
+Release:	0.%{beta}.2
 License:	MIT License
 Group:		Networking/WWW
 URL:		https://code.google.com/p/slimrat/
